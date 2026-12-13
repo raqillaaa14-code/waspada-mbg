@@ -1,0 +1,317 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.header {
+    background: rgba(22, 70, 95, 0.78);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    color: white;
+    padding: 20px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+.atas h2 {
+    margin: 0;
+    font-size: 25px;
+    letter-spacing: 1px;
+}
+
+.atas p {
+    margin: 5px 0 0;
+    font-size: 12px;
+    color: #D5E8ED;
+}
+
+.navbar {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navbar a:hover {
+    color: #8fe7ff;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 65px 7%;
+    background-color: #F4F7F9;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.label {
+    color: #2878B5;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.hero-text h1 {
+    color: #163A5F;
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.hero-text p {
+    color: #526477;
+    line-height: 1.7;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #07546A;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+.hero-button:hover {
+    background-color: #2878B5;
+    transform: translateY(-2px) scale(0.98);
+    
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 5px;
+    display: block;
+}
+
+
+.edukasi {
+    padding: 60px 7%;
+    background-color: #FFFFFF;
+}
+
+.section-title {
+    margin-bottom: 30px;
+}
+
+.section-title h2 {
+    color: #16465F;
+    font-size: 28px;
+}
+
+.section-title p {
+    color: #64748B;
+}
+
+.edukasi-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.edukasi-card {
+    background-color: #F8FAFC;
+    padding: 25px;
+    border: 1px solid #E2E8F0;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.edukasi-card h3 {
+    color: #07546A;
+    font-size: 18px;
+}
+
+.edukasi-card p {
+    color: #526477;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.edukasi-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    border-color: #8ABCCC;
+}
+
+@media (max-width: 768px) {
+    .edukasi-container {
+        grid-template-columns: 1fr;
+    }
+    .hero-image {
+    width: 100%;
+}
+
+.hero-image img {
+    height: 280px;
+}
+}
+
+.berita {
+    padding: 60px 7%;
+    background-color: #F4F7F9;
+}
+
+.berita-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.berita-card {
+    background-color: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 6px;
+    padding: 28px;
+
+    transition: 0.3s ease;
+}
+
+.berita-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.berita-label {
+    color: #526477;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0;
+    text-transform: none;
+    display: block;
+    margin-bottom: 15px;
+} 
+
+.berita-content h3 {
+    color: #163A5F;
+    font-size: 21px;
+    margin: 15px 0;
+    line-height: 1.4;
+}
+
+.berita-content p {
+    color: #526477;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.berita-content small {
+    display: block;
+    color: #8795A3;
+    margin-bottom: 20px;
+}
+
+.berita-content a {
+    display: inline-block;
+    color: #07546A;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.berita-content a:hover {
+    color: #2878B5;
+    transform: translateX(5px);
+}
+
+@media (max-width: 768px) {
+
+    .berita-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+.welcome-popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.popup-content {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+    animation: muncul 0.5s ease;
+}
+
+.popup-content h2 {
+    color: #07546A;
+    margin-bottom: 15px;
+}
+
+.popup-content p {
+    color: #526477;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.popup-content button {
+    background: #07546A;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.popup-content button:hover {
+    background: #087C9B;
+    transform: translateY(-2px) scale(0.98);
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
